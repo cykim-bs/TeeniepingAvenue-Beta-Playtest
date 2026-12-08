@@ -189,7 +189,6 @@
     <type fullname="TeeniepingViewEnterButton" preserve="all" />
     <type fullname="TeeniepingViewJoystick" preserve="all" />
     <type fullname="TeeniepingViewUI" preserve="all" />
-    <type fullname="TeeniepingWaitBubble" preserve="all" />
     <type fullname="TentBuilding" preserve="all" />
     <type fullname="TextEffect" preserve="all" />
     <type fullname="TextEffect_Currency" preserve="all" />
