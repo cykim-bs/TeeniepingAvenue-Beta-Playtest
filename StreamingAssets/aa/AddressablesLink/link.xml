@@ -1,6 +1,9 @@
 <linker>
   <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="AffinityHeartRow" preserve="all" />
+    <type fullname="AllMenuEnterButton" preserve="all" />
+    <type fullname="AllMenuItemCell" preserve="all" />
+    <type fullname="AllMenuPopup" preserve="all" />
     <type fullname="AnimatorRandomStart" preserve="all" />
     <type fullname="AnimatorRestartOnEnable" preserve="all" />
     <type fullname="AttendanceEnterButton" preserve="all" />
@@ -139,7 +142,6 @@
     <type fullname="ScreenshotModeCanvas" preserve="all" />
     <type fullname="ScreenshotModeDragSurface" preserve="all" />
     <type fullname="SellAmountPopup" preserve="all" />
-    <type fullname="SettingsEnterButton" preserve="all" />
     <type fullname="SettingsLanguageGroup" preserve="all" />
     <type fullname="SettingsPopup" preserve="all" />
     <type fullname="ShopAdGiftCard" preserve="all" />
@@ -156,11 +158,11 @@
     <type fullname="ShopPopup" preserve="all" />
     <type fullname="ShopPriceButton" preserve="all" />
     <type fullname="ShopPurchasePopup" preserve="all" />
+    <type fullname="SkysphereFollow" preserve="all" />
     <type fullname="SlicedFillImage" preserve="all" />
     <type fullname="SpecialBuildingBase" preserve="all" />
     <type fullname="SpecialBuildingGachaEntryButton" preserve="all" />
     <type fullname="SpeechBubble" preserve="all" />
-    <type fullname="SplineTimelineController" preserve="all" />
     <type fullname="StarterRegion" preserve="all" />
     <type fullname="StateButton" preserve="all" />
     <type fullname="StorageBasketSpot" preserve="all" />
@@ -232,6 +234,7 @@
     <type fullname="StateButton/ColorUIInfo" preserve="nothing" serialized="true" />
     <type fullname="IntroCutsceneSet/ShotCamera" preserve="nothing" serialized="true" />
     <type fullname="GachaBusPresentationSettings" preserve="nothing" serialized="true" />
+    <type fullname="AllMenuPopup/IconEntry" preserve="nothing" serialized="true" />
     <type fullname="CostumeUpgradePopup/SlotSection" preserve="nothing" serialized="true" />
     <type fullname="SettingsLanguageGroup/LanguageButton" preserve="nothing" serialized="true" />
     <type fullname="GrassBladeSettings" preserve="nothing" serialized="true" />
@@ -336,11 +339,10 @@
     <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
   </assembly>
   <assembly fullname="Unity.Splines, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-    <type fullname="UnityEngine.Splines.SplineAnimate" preserve="all" />
     <type fullname="UnityEngine.Splines.SplineContainer" preserve="all" />
     <type fullname="UnityEngine.Splines.SplineExtrude" preserve="all" />
     <type fullname="UnityEngine.Splines.BezierKnot" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Splines.ExtrusionShapes.Circle" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Splines.ExtrusionShapes.Road" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Splines.KnotLinkCollection" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Splines.Spline" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Splines.Spline/MetaData" preserve="nothing" serialized="true" />
@@ -368,6 +370,8 @@
     <type fullname="TMPro.TMP_InputField/TouchScreenKeyboardEvent" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.Timeline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Timeline.ActivationPlayableAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.ActivationTrack" preserve="all" />
     <type fullname="UnityEngine.Timeline.AnimationPlayableAsset" preserve="all" />
     <type fullname="UnityEngine.Timeline.AnimationTrack" preserve="all" />
     <type fullname="UnityEngine.Timeline.ControlPlayableAsset" preserve="all" />
@@ -447,7 +451,6 @@
     <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
     <type fullname="UnityEngine.MeshCollider" preserve="all" />
     <type fullname="UnityEngine.Rigidbody" preserve="all" />
-    <type fullname="UnityEngine.SphereCollider" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Font" preserve="all" />
